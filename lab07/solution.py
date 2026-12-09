@@ -49,4 +49,19 @@ def column_range(matrix: list[list[float]], column: int) -> float:
 
 
 if __name__ == '__main__':
-    pass
+    print('-> Проверка на обычных значениях:')
+    data = [12, 14.5, 11, 13, 15.5, 10.5]
+    print(reshape_rows(data, 3))  # [[12.0, 14.5, 11.0], [13.0, 15.5, 10.5]]
+    print(reshape_rows(data, 4))  # []
+    matr1 = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+    print(block(matr1, [0, 2], [1, 2]))  # [[2.0, 3.0], [8.0, 9.0]]
+    matr2 = [[1, 2], [3, 4], [5, 6]]
+    print(column_means(matr2))  # [3.0, 4.0]
+    matr3 = [[1, 2], [5, 7]]
+    print(column_range(matr3, 1))  # 5.0
+
+    print('-> Проверка на пустых значениях:')
+    print(reshape_rows([], 1))  # []
+    print(block([], [], []))  # []
+    print(column_means([]))  # []
+    print(column_range([], 0))  # 0.0

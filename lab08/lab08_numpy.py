@@ -28,3 +28,12 @@ print(identity, identity.dtype, identity.shape, identity.ndim, identity.size)
 3) ndim - число измерений массива (число осей)
 4) size - общее количество элементов
 '''
+
+# Задание №2
+print(f"Массив hours: {hours}")
+
+print("Третий элемент:", hours[2])
+print("Последний элемент:", hours[-1])
+print("Элементы с индексами 2–5:", hours[2:6])
+print("Каждый второй элемент:", hours[1::2])
+print("Массив в обратном порядке:", hours[::-1])

@@ -55,3 +55,29 @@ print('Первая строка:', temperatures[0, :])
 print('Последний столбец:', temperatures[:, -1])
 print('Первые две строки без первого столбца:', temperatures[:2, 1:], sep='\n')
 print('Центральный фрагмент 2x2:', temperatures[:2, 1:3], sep='\n')
+
+# Задание №4
+matrix = np.arange(1, 26).reshape(5, 5)
+
+print('\nМассив matrix:')
+print(matrix)
+
+slice1 = matrix[:3, :]
+print('Первые три строки:', slice1, sep='\n')
+print('Форма:', slice1.shape)
+
+slice2 = matrix[-2:, :]
+print('Последние две строки:', slice2, sep='\n')
+print('Форма:', slice2.shape)
+
+slice3 = matrix[:, :2]
+print('Первые два столбца:', slice3, sep='\n')
+print('Форма:', slice3.shape)
+
+slice4 = matrix[1:4, 2:5]
+print('Фрагмент из строк с индексами 1–3 и столбцов 2–4:', slice4, sep='\n')
+print('Форма:', slice4.shape)
+
+slice5 = matrix[-2:, -2:]
+print('Угловой блок 2x2 в правом нижнем углу:', slice5, sep='\n')
+print('Форма:', slice5.shape)

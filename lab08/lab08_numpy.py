@@ -81,3 +81,38 @@ print('Форма:', slice4.shape)
 slice5 = matrix[-2:, -2:]
 print('Угловой блок 2x2 в правом нижнем углу:', slice5, sep='\n')
 print('Форма:', slice5.shape)
+
+# Задание №5
+# Примеры (начало)
+vector = np.array([10, 20, 30, 40, 50])
+print('Изначальный вектор:', vector)
+vector[1:4] = 0
+print('Измененный вектор:', vector)
+
+small_matrix = np.arange(1, 10).reshape(3, 3)
+print('Изначальная матрица:', small_matrix, sep='\n')
+small_matrix[0, :] = -1
+print('Первое изменение:', small_matrix, sep='\n')
+small_matrix[1:, 1:] = 9
+print('Второе изменение:', small_matrix, sep='\n')
+# Примеры (конец)
+
+changed_hours = hours.copy()
+changed_hours[2:5] = 99
+changed_hours[::2] = -1
+print('Массив changed_hours:', changed_hours, sep='\n')
+print('Массив hours:', hours, sep='\n')
+
+'''
+Функция .copy() нужна для создания независимой копии массива.
+Если просто присвоить changed_hours = hours, то изменения в changed_hours
+затронули бы и hours, так как обе переменные ссылались бы на один и тот же
+массив в памяти.
+'''
+
+changed_matrix = matrix.copy()
+changed_matrix[1, :] = 0
+changed_matrix[:, -1] = -1
+changed_matrix[1:4, 1:4] = 100
+print('Итоговая матрица changed_matrix:', changed_matrix, sep='\n')
+print('Исходная матрица matrix:', matrix, sep='\n')

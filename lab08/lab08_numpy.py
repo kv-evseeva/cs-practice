@@ -30,13 +30,13 @@ print(identity, identity.dtype, identity.shape, identity.ndim, identity.size)
 '''
 
 # Задание №2
-print(f"Массив hours: {hours}")
+print(f'Массив hours: {hours}')
 
-print("Третий элемент:", hours[2])
-print("Последний элемент:", hours[-1])
-print("Элементы с индексами 2–5:", hours[2:6])
-print("Каждый второй элемент:", hours[1::2])
-print("Массив в обратном порядке:", hours[::-1])
+print('Третий элемент:', hours[2])
+print('Последний элемент:', hours[-1])
+print('Элементы с индексами 2–5:', hours[2:6])
+print('Каждый второй элемент:', hours[1::2])
+print('Массив в обратном порядке:', hours[::-1])
 
 # Задание №3
 temperatures = np.array([

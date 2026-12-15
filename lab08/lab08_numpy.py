@@ -116,3 +116,22 @@ changed_matrix[:, -1] = -1
 changed_matrix[1:4, 1:4] = 100
 print('Итоговая матрица changed_matrix:', changed_matrix, sep='\n')
 print('Исходная матрица matrix:', matrix, sep='\n')
+
+# Задание №6
+numbers = np.arange(12)
+print('\nМассив numbers:')
+print(numbers)
+print('Форма:', numbers.shape)
+table = numbers.reshape(3, 4)
+print('\nТаблица table:')
+print(table)
+print('Форма:', table.shape)
+transposed = table.T
+print('\nТаблица transposed:')
+print(transposed)
+print('Форма:', transposed.shape)
+
+'''
+Функция reshape(3, 4) работает, поскольку в массиве numbers 12 элементов и его можно перестроить в форму (3, 4), которая требует 12 элементов.
+Для reshape(5, 3) такого сделать нельзя, вызовется ошибка. Форма (5, 3) требует 15 элементов, а исходный массив содержит всего 12.
+'''
